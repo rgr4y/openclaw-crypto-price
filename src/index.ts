@@ -4,7 +4,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const SCRIPT_PATH = join(__dirname, "..", "scripts", "get_price.py");
+const SCRIPT_PATH = join(__dirname, "get_price.py");
 
 function runPriceScript(args: string[]): Promise<string> {
   return new Promise((resolve, reject) => {
