@@ -1,6 +1,6 @@
 {
   "name": "openclaw-crypto-price",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Cryptocurrency price checker for OpenClaw — fetch live prices via /price command without hitting an LLM.",
   "type": "module",
   "license": "MIT",
