@@ -1,0 +1,35 @@
+{
+  "name": "openclaw-crypto-price",
+  "version": "0.0.1",
+  "description": "Cryptocurrency price checker for OpenClaw — fetch live prices via /price command without hitting an LLM.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rob Vella <me@robvella.com>",
+  "scripts": {
+    "lint": "eslint src --ext .ts",
+    "price": "python3 scripts/get_price.py"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8",
+    "@typescript-eslint/parser": "^8",
+    "eslint": "^9"
+  },
+  "keywords": [
+    "openclaw",
+    "crypto",
+    "bitcoin",
+    "price",
+    "plugin"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "files": [
+    "src/",
+    "scripts/",
+    "openclaw.plugin.json",
+    "README.md"
+  ]
+}

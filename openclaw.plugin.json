@@ -1,0 +1,16 @@
+{
+  "id": "openclaw-crypto-price",
+  "name": "OpenClaw Crypto Price",
+  "description": "Live cryptocurrency prices via /price command. No LLM invocation — runs deterministically.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "coins": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Default coins to show when /price is called with no arguments. Defaults to [\"BTC\", \"PAXG\", \"XMR\", \"ZANO\"]."
+      }
+    }
+  }
+}
